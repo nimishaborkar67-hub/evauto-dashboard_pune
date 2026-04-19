@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+header {
+  background: #1f2937;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+#map {
+  width: 70%;
+}
+
+.dashboard {
+  width: 30%;
+  padding: 15px;
+  background: #f3f4f6;
+  overflow-y: auto;
+}
+
+.legend-box {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-right: 5px;
+}
+
+canvas {
+  margin-top: 10px;
+}
+
+.desc {
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 1.5;
+}

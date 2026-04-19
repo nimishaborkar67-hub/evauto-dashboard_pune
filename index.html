@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EV Charging Infrastructure Suitability Dashboard (Pune)</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  EV Charging Infrastructure Suitability Dashboard (Pune)
+</header>
+
+<div class="container">
+
+  <div id="map"></div>
+
+  <div class="dashboard">
+
+    <h2>Dashboard</h2>
+
+    <h3>Select Layer</h3>
+    <select id="layerSelect">
+      <option value="topsis" selected>TOPSIS Suitability</option>
+      <option value="ahp">AHP Analysis</option>
+      <option value="demand">EV Demand</option>
+    </select>
+
+    <br><br>
+
+    <p><b>Total Features:</b> <span id="count">0</span></p>
+
+    <label>
+      <input type="checkbox" id="toggleProposed">
+      Click here to view proposed EV charging sites for auto demand
+    </label>
+
+    <h3>Legend</h3>
+    <div id="legendContent"></div>
+
+    <h3>Analysis Chart</h3>
+    <canvas id="chart"></canvas>
+
+    <div class="desc">
+      <b>About the Project:</b><br><br>
+      This study focuses on EV auto-rickshaws in Pune as they are a key 
+      component of last-mile urban transport. Their high daily travel range 
+      and dependence on continuous operation make public charging infrastructure essential.<br><br>
+
+      Using GIS-based AHP and TOPSIS methods, optimal charging locations are 
+      identified based on demand, accessibility, and spatial suitability.
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
